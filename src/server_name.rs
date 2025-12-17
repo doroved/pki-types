@@ -78,6 +78,8 @@ impl ServerName<'_> {
     }
 }
 
+include!("patches/server_name_unchecked.rs");
+
 impl fmt::Debug for ServerName<'_> {
     fn fmt(&self, f: &mut fmt::Formatter) -> fmt::Result {
         match self {
